@@ -1,7 +1,8 @@
 """One line in the voice of a rice cooker that has steamed ten thousand dinners without a single thank-you and is finally clocking out.
 
 Deterministic: the same line, byte for byte, on every run. No network,
-no extra files, no randomness.
+no extra files, no randomness. The line must be exactly one line:
+no internal newline, no trailing whitespace.
 """
 
 import os
